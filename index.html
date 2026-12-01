@@ -15,7 +15,6 @@
         
 @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@400;500;600;700;800&display=swap');
 
-/* Shared reset and design tokens required by the course section */
 *,
 *::before,
 *::after {
@@ -84,9 +83,6 @@ body {
     font-size: var(--text-base);
     line-height: var(--leading-normal);
     -webkit-font-smoothing: antialiased;
-}
-main{
-    display: inline-block;
 }
 
 img {
@@ -649,6 +645,8 @@ input:focus-visible {
                 <button type="button" class="tabs" data-category="marketing" aria-pressed="false">Marketing</button>
                 <button type="button" class="tabs" data-category="microsoft-office" aria-pressed="false">Microsoft Office Suite</button>
                 <button type="button" class="tabs" data-category="computer-literacy" aria-pressed="false">Computer Literacy</button>
+                <button type="button" class="tabs" data-category="networking" aria-pressed="false">Networking</button>
+                <button type="button" class="tabs" data-category="cybersecurity" aria-pressed="false">Cybersecurity</button>
             </div>
 
             <div class="cards">
@@ -819,7 +817,7 @@ input:focus-visible {
                 <article class="card c7">
                     <img
                         src="./images/Category-img/DigitalMarketing.jpg"
-                        alt="Computer networking course"
+                        alt="Course training"
                         loading="lazy"
                     >
                     <div class="card-content">
@@ -832,7 +830,7 @@ input:focus-visible {
                             Learn how to reach and engage online audiences through content strategy, search engine optimization, social media, email campaigns, and digital advertising. Use analytics to measure results and improve campaigns.
                         
                         </p>
-                        <a class="course-link" data-open-subcourses="20,23" data-open-category="marketing" href="#contact">
+                        <a class="course-link" data-open-subcourses="20,23" data-open-category="marketing" href="#">
                             Learn More
                             <i class="fa-solid fa-arrow-right"
                                aria-hidden="true"></i>
@@ -856,7 +854,7 @@ input:focus-visible {
                             Explore how Building Information Modelling (BIM) supports the planning, design, and coordination of construction projects. Learn how digital building models help teams visualize information and collaborate more effectively.
                         
                         </p>
-                        <a class="course-link" data-open-subcourses="6,8,9,10" href="https://ictacademy.com.ng/courses/bim/"rel="noopener noreferrer">
+                        <a class="course-link" data-open-subcourses="6,8,9,10" href="https://ictacademy.com.ng/courses/bim/" rel="noopener noreferrer">
                             Learn More
                             <i class="fa-solid fa-arrow-right"
                                aria-hidden="true"></i>
@@ -867,7 +865,7 @@ input:focus-visible {
                 <article class="card c9">
                     <img
                         src="./images/Category-img/cad.jpg"
-                        alt="Computer networking course"
+                        alt="Computer-aided design course"
                         loading="lazy"
                     >
                     <div class="card-content">
@@ -880,7 +878,7 @@ input:focus-visible {
                             Develop a foundation in computer-aided design (CAD), using digital tools to create, edit, and interpret technical drawings and design models for engineering, architecture, and manufacturing.
                         
                         </p>
-                        <a class="course-link" data-open-subcourses="1,2,3,4,5,6,7,8,9,10,11,12,13,14" data-open-category="cad" href="./CAD.html" rel="noopener noreferrer">
+                        <a class="course-link" data-open-subcourses="1,2,3,4,5,6,7,8,9,10,11,12,13,14" href="./CAD.html" rel="noopener noreferrer">
                             Learn More
                             <i class="fa-solid fa-arrow-right"
                                aria-hidden="true"></i>
@@ -891,7 +889,7 @@ input:focus-visible {
                 <article class="card c10">
                     <img
                         src="./images/Category-img/Programming.jpg"
-                        alt="Computer networking course"
+                        alt="Course training"
                         loading="lazy"
                     >
                     <div class="card-content">
@@ -904,7 +902,7 @@ input:focus-visible {
                             Build a strong programming foundation by learning variables, data types, operators, conditionals, loops, functions, and basic problem-solving. Practise turning step-by-step logic into working code.
                         
                         </p>
-                        <a class="course-link" data-open-subcourses="18,19,35,36,37,38,39" data-open-category="programming" href="https://ictacademy.com.ng/software-development/" rel="noopener noreferrer">
+                        <a class="course-link" data-open-subcourses="18,19,35,36,37,38,39" href="https://ictacademy.com.ng/software-development/" rel="noopener noreferrer">
                             Learn More
                             <i class="fa-solid fa-arrow-right"
                                aria-hidden="true"></i>
@@ -915,7 +913,7 @@ input:focus-visible {
                 <article class="card c11">
                     <img
                         src="./images/Category-img/Ms-Office-Suite.jpg"
-                        alt="Computer networking course"
+                        alt="Course training"
                         loading="lazy"
                     >
                     <div class="card-content">
@@ -928,7 +926,7 @@ input:focus-visible {
                             Build practical workplace skills with Microsoft Word, Excel, PowerPoint, and other commonly used Office tools. Create polished documents, organize and analyse spreadsheet data, and deliver clear presentations.
                         
                         </p>
-                        <a class="course-link" data-open-subcourses="29,30,31,32" data-open-category="microsoft-office" href="https://ictacademy.com.ng/office-management/" rel="noopener noreferrer">
+                        <a class="course-link" data-open-subcourses="29,30,31,32" href="https://ictacademy.com.ng/office-management/" rel="noopener noreferrer">
                             Learn More
                             <i class="fa-solid fa-arrow-right"
                                aria-hidden="true"></i>
@@ -939,7 +937,7 @@ input:focus-visible {
                 <article class="card c12">
                     <img
                         src="./images/Category-img/Data-Processing.jpeg"
-                        alt="Computer networking course"
+                        alt="Course training"
                         loading="lazy"
                     >
                     <div class="card-content">
@@ -961,8 +959,8 @@ input:focus-visible {
                 </article>
                 <article class="card c5">
                     <img
-                        src="./images/Category-img//promanagement.png"
-                        alt="Computer networking course"
+                        src="./images/Category-img/promanagement.png"
+                        alt="Course training"
                         loading="lazy"
                     >
                     <div class="card-content">
@@ -985,7 +983,7 @@ input:focus-visible {
                 <article class="card c5">
                     <img
                         src="./images/Category-img/Software development.png"
-                        alt="Computer networking course"
+                        alt="Course training"
                         loading="lazy"
                     >
                     <div class="card-content">
@@ -1015,9 +1013,9 @@ input:focus-visible {
                     >
                     <div class="card-content">
                         <p class="course-category">Creative Technology</p>
-                        <h3>Product Design</h3>
+                        <h3>Product Design UI/UX</h3>
                         <p class="description">
-                            Learn how to design useful and engaging digital products by
+                            Master how to design useful and engaging digital products by
                             understanding user needs, planning user journeys, creating
                             wireframes, and designing clear, intuitive user interfaces.
                         </p>
@@ -1233,7 +1231,7 @@ input:focus-visible {
                             communicate value, and create effective marketing campaigns.
                         </p>
                 
-                        <a class="course-link" data-open-subcourses="20,21,22,23" data-open-category="marketing" href="#" rel="noopener noreferrer">
+                        <a class="course-link" data-open-subcourses="20,23" data-open-category="marketing" href="#" rel="noopener noreferrer">
                             Learn More
                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </a>
@@ -1283,8 +1281,8 @@ const subcourses = [
         "duration": "4 weeks",
         "image": "./CAD-img/Autocad-electrical-2.jpg",
         "description": "Learn electrical design and drafting using AutoCAD Electrical.",
-        "registerLink": "https://ictacademy.com.ng/courses/autocad-electrical-2/",
-        "learnMoreLink": "https://ictacademy.com.ng/register-now/",
+        "registerLink": "https://ictacademy.com.ng/register-now/",
+        "learnMoreLink": "https://ictacademy.com.ng/courses/autocad-electrical-2/",
         "category": "cad"
     },
     {
@@ -1434,7 +1432,7 @@ const subcourses = [
         "image": "./CAD-img/oracle-1.gif",
         "description": "Explore design and modelling tools through practical training.",
         "registerLink": "https://ictacademy.com.ng/register-now/",
-        "learnMoreLink": "https://ictacademy.com.ng/register-now/",
+        "learnMoreLink": "https://ictacademy.com.ng/courses/oracle-12c/",
         "category": "computer-literacy"
     },
     {
@@ -1444,17 +1442,17 @@ const subcourses = [
         "image": "./CAD-img/Web-Design.jpeg",
         "description": "Explore design and modelling tools through practical training.",
         "registerLink": "https://ictacademy.com.ng/register-now/",
-        "learnMoreLink": "#https://ictacademy.com.ng/courses/web-design/",
+        "learnMoreLink": "https://ictacademy.com.ng/courses/web-design/",
         "category": "programming"
     },
     {
         "id": 19,
-        "title": "Web Development(Backend)",
+        "title": "Web Development (Backend)",
         "duration": "4 weeks",
         "image": "./CAD-img/Web-Development-Programming.jpg",
         "description": "Explore design and modelling tools through practical training.",
         "registerLink": "https://ictacademy.com.ng/register-now/",
-        "learnMoreLink": "https://ictacademy.com.ng/register-now/",
+        "learnMoreLink": "https://ictacademy.com.ng/courses/web-development/",
         "category": "programming"
     },
     {
@@ -1469,7 +1467,7 @@ const subcourses = [
     },
     {
         "id": 21,
-        "title": "Grapghics Design",
+        "title": "Graphics Design",
         "duration": "4 weeks",
         "image": "./CAD-img/Graphics-Design.jpg",
         "description": "Explore design and modelling tools through practical training.",
@@ -1509,7 +1507,7 @@ const subcourses = [
     },
     {
         "id": 25,
-        "title": "Compatia A+",
+        "title": "CompTIA A+",
         "duration": "4 weeks",
         "image": "./CAD-img/Comptia-A.jpg",
         "description": "Explore design and modelling tools through practical training.",
@@ -1519,13 +1517,13 @@ const subcourses = [
     },
     {
         "id": 26,
-        "title": "Compatia N+",
+        "title": "CompTIA Network+",
         "duration": "4 weeks",
         "image": "./CAD-img/Comptia-N.png",
         "description": "Explore design and modelling tools through practical training.",
         "registerLink": "https://ictacademy.com.ng/register-now/",
         "learnMoreLink": "https://ictacademy.com.ng/courses/comptia-n/",
-        "category": "computer-literacy"
+        "category": "networking"
     },
     {
         "id": 27,
@@ -1535,7 +1533,7 @@ const subcourses = [
         "description": "Explore design and modelling tools through practical training.",
         "registerLink": "https://ictacademy.com.ng/register-now/",
         "learnMoreLink": "https://ictacademy.com.ng/courses/ccna/",
-        "category": "computer-literacy"
+        "category": "networking"
     },
     {
         "id": 28,
@@ -1549,7 +1547,7 @@ const subcourses = [
     },
     {
         "id": 29,
-        "title": "Advance Microsoft Excel",
+        "title": "Advanced Microsoft Excel",
         "duration": "4 weeks",
         "image": "./CAD-img/Microsoft-Excel-2016-Advanced-Training.jpg",
         "description": "Explore design and modelling tools through practical training.",
@@ -1595,7 +1593,7 @@ const subcourses = [
         "description": "Explore design and modelling tools through practical training.",
         "registerLink": "https://ictacademy.com.ng/register-now/",
         "learnMoreLink": "https://ictacademy.com.ng/courses/data-processing/",
-        "category": "computer-literacy"
+        "category": "cybersecurity"
     },
     {
         "id": 34,
@@ -1605,7 +1603,7 @@ const subcourses = [
         "description": "Explore design and modelling tools through practical training.",
         "registerLink": "https://ictacademy.com.ng/register-now/",
         "learnMoreLink": "https://ictacademy.com.ng/courses/desktop-publishing/",
-        "category": "computer-literacy"
+        "category": "cybersecurity"
     },
     {
         "id": 35,
@@ -1678,7 +1676,9 @@ const categoryLabels = {
     cad: "Computer Aided Design",
     marketing: "Marketing",
     "microsoft-office": "Microsoft Office Suite",
-    "computer-literacy": "Computer Literacy"
+    "computer-literacy": "Computer Literacy",
+    networking: "Networking",
+    cybersecurity: "Cybersecurity"
 };
 
 function logState(message, details = {}) {
@@ -1692,6 +1692,14 @@ function normalize(value = "") {
         .replace(/[\u0300-\u036f]/g, "")
         .replace(/[^a-z0-9]+/g, " ")
         .trim();
+}
+
+function getMainCourseSearchText(card) {
+    return normalize([
+        card.querySelector("h3")?.textContent,
+        card.querySelector(".course-category")?.textContent,
+        card.querySelector(".description")?.textContent
+    ].join(" "));
 }
 
 function getSubcourseSearchText(course) {
@@ -1769,6 +1777,7 @@ function updateTabVisibility(availableCategories, activeCategory = "") {
     tabButtons.forEach(button => {
         const category = button.dataset.category;
         const isAvailable = availableCategories.includes(category);
+
         button.hidden = !isAvailable;
         button.classList.toggle("active", category === activeCategory);
         button.setAttribute("aria-pressed", String(category === activeCategory));
@@ -1777,26 +1786,39 @@ function updateTabVisibility(availableCategories, activeCategory = "") {
     categoryTabs.hidden = availableCategories.length === 0;
 }
 
-function showMainCourses() {
-    searchInput.value = "";
-    mainCards.forEach(card => card.hidden = false);
-    mainCardsContainer.hidden = false;
-    subcourseSection.hidden = true;
+function resetCategoryTabs() {
     categoryTabs.hidden = true;
+
     tabButtons.forEach(button => {
         button.classList.remove("active");
         button.setAttribute("aria-pressed", "false");
         button.hidden = false;
     });
-    mainError.hidden = false;
-    mainError.style.display = "none";
+}
+
+function showMainCourses() {
+    searchInput.value = "";
+    mainCards.forEach(card => card.hidden = false);
+    mainCardsContainer.hidden = false;
+    subcourseSection.hidden = true;
+    resetCategoryTabs();
+
+    mainError.hidden = true;
     subcourseError.hidden = true;
     subcourseContainer.replaceChildren();
     subcourseCount.textContent = "";
-    logState("Main course categories displayed");
+
+    logState("All main course cards displayed", { count: mainCards.length });
 }
 
-function showSubcourses({ category = "", query = searchInput.value.trim(), scroll = false, courseIds = null, heading = "" } = {}) {
+function showSubcourses({
+    category = "",
+    query = "",
+    scroll = false,
+    courseIds = null,
+    heading = "",
+    showMain = false
+} = {}) {
     let matchingCourses = getMatchingSubcourses(query, category);
 
     if (Array.isArray(courseIds)) {
@@ -1806,100 +1828,215 @@ function showSubcourses({ category = "", query = searchInput.value.trim(), scrol
 
     const availableCategories = [...new Set(matchingCourses.map(course => course.category))];
 
-    mainCardsContainer.hidden = true;
-    mainError.hidden = true;
+    if (!showMain) {
+        mainCardsContainer.hidden = true;
+        mainCards.forEach(card => card.hidden = false);
+    }
+
     subcourseSection.hidden = false;
     renderSubcourses(matchingCourses);
 
     if (Array.isArray(courseIds)) {
-        categoryTabs.hidden = true;
-        tabButtons.forEach(button => {
-            button.classList.remove("active");
-            button.setAttribute("aria-pressed", "false");
-            button.hidden = true;
-        });
+        resetCategoryTabs();
     } else {
         updateTabVisibility(availableCategories, category);
     }
 
-    subcourseTitle.textContent = heading || (category ? categoryLabels[category] : (query ? `Search results for “${query}”` : "Available Courses"));
-    subcourseCount.textContent = `${matchingCourses.length} ${matchingCourses.length === 1 ? "course" : "courses"} found`;
+    subcourseTitle.textContent = heading ||
+        (category ? categoryLabels[category] : (query ? `Subcourses matching “${query}”` : "Available Courses"));
+
+    subcourseCount.textContent =
+        `${matchingCourses.length} ${matchingCourses.length === 1 ? "course" : "courses"} found`;
+
     subcourseError.hidden = matchingCourses.length > 0;
+    logState("Subcourse results updated", {
+        query,
+        category,
+        courseIds,
+        count: matchingCourses.length,
+        availableCategories
+    });
 
-    logState("Subcourse results updated", { query, category, courseIds, count: matchingCourses.length, availableCategories });
+    if (scroll) {
+        subcourseSection.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+}
 
-    if (scroll) subcourseSection.scrollIntoView({ behavior: "smooth", block: "start" });
+function showSearchResults(query, scroll = false) {
+    const searchTerm = normalize(query);
+
+    if (!searchTerm) {
+        showMainCourses();
+        return;
+    }
+
+    const matchingMainCards = mainCards.filter(card =>
+        getMainCourseSearchText(card).includes(searchTerm)
+    );
+
+    const matchingSubcourses = getMatchingSubcourses(query);
+    const matchingMainSet = new Set(matchingMainCards);
+
+    mainCards.forEach(card => {
+        card.hidden = !matchingMainSet.has(card);
+    });
+
+    mainCardsContainer.hidden = matchingMainCards.length === 0;
+    mainError.hidden = matchingMainCards.length > 0 || matchingSubcourses.length > 0;
+
+    if (matchingSubcourses.length > 0) {
+        subcourseSection.hidden = false;
+        renderSubcourses(matchingSubcourses);
+
+        const availableCategories = [...new Set(matchingSubcourses.map(course => course.category))];
+        updateTabVisibility(availableCategories);
+
+        subcourseTitle.textContent = `Matching Subcourses`;
+        subcourseCount.textContent =
+            `${matchingSubcourses.length} ${matchingSubcourses.length === 1 ? "subcourse" : "subcourses"} found`;
+        subcourseError.hidden = true;
+    } else {
+        subcourseSection.hidden = true;
+        subcourseContainer.replaceChildren();
+        subcourseCount.textContent = "";
+        subcourseError.hidden = true;
+        resetCategoryTabs();
+    }
+
+    logState("Global search completed", {
+        query,
+        mainCourseMatches: matchingMainCards.length,
+        subcourseMatches: matchingSubcourses.length
+    });
+
+    if (scroll) {
+        const target = matchingMainCards.length > 0 ? mainCardsContainer : subcourseSection;
+        target.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
 }
 
 function handleSearch() {
     const query = searchInput.value.trim();
+
     if (!query) {
         showMainCourses();
         return;
     }
-    showSubcourses({ query, scroll: true });
+
+    showSearchResults(query, true);
 }
 
 searchInput.addEventListener("input", () => {
     const query = searchInput.value.trim();
+
     if (!query) {
         showMainCourses();
         return;
     }
-    showSubcourses({ query });
-});
 
-backToMainButton.addEventListener("click", () => {
-    showMainCourses();
-    document.getElementById("courses").scrollIntoView({ behavior: "smooth", block: "start" });
-    logState("Back to all main courses button clicked");
+    showSearchResults(query);
 });
 
 searchButton.addEventListener("click", handleSearch);
+
 searchInput.addEventListener("keydown", event => {
-    if (event.key === "Enter") handleSearch();
+    if (event.key === "Enter") {
+        handleSearch();
+    }
+
     if (event.key === "Escape") {
-        searchInput.value = "";
         showMainCourses();
     }
 });
 
+backToMainButton.addEventListener("click", () => {
+    showMainCourses();
+    document.getElementById("courses").scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+    });
+    logState("Back to all main courses button clicked");
+});
+
 categoryTabs.addEventListener("click", event => {
     const button = event.target.closest("[data-category]");
+
     if (!button || button.hidden) return;
-    showSubcourses({ category: button.dataset.category, query: searchInput.value.trim() });
+
+    searchInput.value = "";
+    mainCardsContainer.hidden = true;
+
+    showSubcourses({
+        category: button.dataset.category,
+        query: "",
+        scroll: false
+    });
+
     logState("Category tab selected", { category: button.dataset.category });
 });
 
 mainCardsContainer.addEventListener("click", event => {
-    const link = event.target.closest(".course-link[data-open-category], .course-link[data-open-subcourses]");
+    const link = event.target.closest(".course-link[data-open-subcourses], .course-link[data-open-category]");
+
     if (!link) return;
 
-    event.preventDefault();
-    searchInput.value = "";
-
     if (link.dataset.openSubcourses) {
-        const courseIds = link.dataset.openSubcourses.split(",").map(id => id.trim()).filter(Boolean);
-        const cardTitle = link.closest(".card")?.querySelector("h3")?.textContent.trim() || "Related Courses";
-        showSubcourses({ courseIds, heading: `${cardTitle} Courses`, query: "", scroll: true });
-        logState("Main course opened exact subcourse list", { cardTitle, courseIds });
+        event.preventDefault();
+
+        const courseIds = link.dataset.openSubcourses
+            .split(",")
+            .map(id => Number(id.trim()))
+            .filter(Number.isFinite);
+
+        const cardTitle =
+            link.closest(".card")?.querySelector("h3")?.textContent.trim() || "Related";
+
+        searchInput.value = "";
+
+        showSubcourses({
+            courseIds,
+            heading: `${cardTitle} Courses`,
+            query: "",
+            scroll: true
+        });
+
+        logState("Main course opened its exact subcourse list", {
+            cardTitle,
+            courseIds
+        });
+
         return;
     }
 
     if (link.dataset.openCategory) {
-        showSubcourses({ category: link.dataset.openCategory, query: "", scroll: true });
-        logState("Main course opened category subcourses", { category: link.dataset.openCategory });
+        event.preventDefault();
+
+        searchInput.value = "";
+
+        showSubcourses({
+            category: link.dataset.openCategory,
+            query: "",
+            scroll: true
+        });
+
+        logState("Main course opened its category", {
+            category: link.dataset.openCategory
+        });
     }
 });
 
 const initialCategory = new URLSearchParams(window.location.search).get("category");
+
 if (initialCategory && categoryLabels[initialCategory]) {
     showSubcourses({ category: initialCategory });
 } else {
     showMainCourses();
 }
 
-logState("Catalogue initialized", { mainCards: mainCards.length, subcourses: subcourses.length });
-    </script>
+logState("Catalogue initialized", {
+    mainCards: mainCards.length,
+    subcourses: subcourses.length
+});
+</script>
 </body>
 </html>
